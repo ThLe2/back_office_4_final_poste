@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Évaluation de la journée — Trois situations et un SMS</title><style>:root{--p:#8C1E70;--d:#5E1349;--l:#F4E6EE;--b:#FAF6F8;--g:#3C3C3C;--m:#8A7A85;--t:#E8DCE5;--r:#C77BAA}
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Évaluation de la journée — Trois situations, dont un SMS</title><style>:root{--p:#8C1E70;--d:#5E1349;--l:#F4E6EE;--b:#FAF6F8;--g:#3C3C3C;--m:#8A7A85;--t:#E8DCE5;--r:#C77BAA}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--g);background:var(--b);line-height:1.5;font-size:16px}
 header{background:var(--d);color:#fff;padding:18px 24px}header .k{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--r);font-weight:700}
 header h1{margin:4px 0 0;font-size:24px}main{max-width:1100px;margin:0 auto;padding:20px 16px 40px}
@@ -17,35 +17,49 @@ button{font-family:inherit;cursor:pointer}.btn{background:var(--p);color:#fff;bo
 .chrono{font-size:24px;font-weight:700;color:var(--d);font-variant-numeric:tabular-nums}.lr{text-align:right}
 details{background:#fff;border:1px solid var(--t);border-radius:8px;margin:10px 0}details>summary{cursor:pointer;padding:10px 14px;font-weight:700;color:var(--d)}
 details>div{padding:0 14px 12px}ul.plan{margin:0;padding-left:20px}ul.plan li{margin:4px 0}
-.calc td:last-child{text-align:right;white-space:nowrap}.calc tr.tot td{font-weight:700;background:var(--l)}</style></head><body><header><div class="k">Back Office 4 · Gérer le suivi d’un dossier client unique sur plusieurs canaux</div><h1>Évaluation de la journée — Trois situations et un SMS</h1></header><main>
-<div class="box consigne">Le dossier Technica Distribution continue. Vous traitez <b>trois situations</b> dans l’ordre, puis un <b>SMS</b>. Vous disposez d’<b>1 h 20</b> au total. Les montants doivent être exacts : reprenez ce qui a été réservé, l’acompte versé et la remise accordée.</div>
+.calc td:last-child{text-align:right;white-space:nowrap}.calc tr.tot td{font-weight:700;background:var(--l)}a.site{color:var(--p);font-weight:700}</style></head><body><header><div class="k">Back Office 4 · Gérer le suivi d’un dossier client unique sur plusieurs canaux</div><h1>Évaluation de la journée — Trois situations, dont un SMS</h1></header><main>
+<div class="box consigne">Le dossier Golf Omaha Beach se poursuit : M. Arnout, satisfait de son séminaire, vous écrit désormais <b>à titre personnel</b>. Vous traitez <b>trois situations</b> dans l’ordre. Vous disposez d’<b>1 h 20</b> au total. Cherchez pour le client et soyez précis(e) : les informations se trouvent dans le dossier, sur le site de l’enseignant du golf et sur le site de l’Éducation nationale.</div>
 <div class="box" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div>Temps indicatif : <b>1 h 20</b>. Le chronomètre vous aide à gérer votre temps ; il ne bloque rien.</div><div class="chrono" id="ch" aria-live="off"></div><button class="btn" id="go">Démarrer le chronomètre</button></div><script>let t=4800;const ch=document.getElementById("ch");function aff(){const a=Math.abs(t),h=Math.floor(a/3600),mn=Math.floor(a%3600/60),s=a%60;ch.textContent=(t<0?"-":"")+(h?h+":"+String(mn).padStart(2,"0"):mn)+":"+String(s).padStart(2,"0");if(t<0)ch.style.color="#C62828";}aff();document.getElementById("go").onclick=function(){this.disabled=true;this.textContent="Chronomètre lancé";setInterval(()=>{t--;aff();},1000);};</script>
-<h2>Situation A — Deux participants de plus</h2>
-<p>Rappel : M. Arnout a réservé pour 14 personnes ; vous lui avez accordé une remise de 5 % et il a versé un acompte de 892,05 €.</p>
-<div class="doc"><div class="mailh"><div><b>Le</b>15 juin</div><div><b>De</b>t.arnout@technica.com</div><div><b>À</b>omahabeachgolfclub@sfr.fr</div><div><b>Objet</b>Séminaire de septembre — participants</div></div><p>Bonjour,</p><p>Deux collaborateurs supplémentaires se joignent à nous : nous serons donc 16. Ils suivront le même programme que les autres, logés en chambre simple, mais ne joueront pas au golf.</p><p>Pouvez-vous m’indiquer le nouveau montant et ce que je dois vous verser en plus ?</p><p>Cordialement,</p><p>Thierry Arnout</p></div>
-<p class="aide"><b>À faire :</b> répondez par courriel le 16 juin. Donnez le nouveau montant, remise de 5 % maintenue, et le complément d’acompte à verser.</p>
-<h2>Situation B — Une annulation envisagée</h2>
-<div class="doc"><div class="mailh"><div><b>Le</b>30 août</div><div><b>De</b>t.arnout@technica.com</div><div><b>À</b>omahabeachgolfclub@sfr.fr</div><div><b>Objet</b>Annulation ?</div></div><p>Bonjour,</p><p>Une réunion importante vient d’être fixée chez un client le 8 septembre. J’envisage d’annuler notre séminaire. Pouvez-vous me confirmer que l’acompte me sera remboursé ?</p><p>Cordialement,</p><p>Thierry Arnout</p></div>
-<p class="aide"><b>À faire :</b> répondez par courriel le jour même. Rappelez avec tact ce que prévoient les conditions générales de vente, chiffrez ce que coûterait l’annulation, et cherchez à préserver le séminaire.</p>
-<h2>Situation C — La confirmation finale</h2>
-<p>M. Arnout a versé le complément d’acompte le 17 juin. Le 2 septembre, il vous téléphone : il maintient le séminaire, pour 16 personnes, aux dates prévues.</p>
-<p class="aide"><b>À faire :</b> confirmez-lui par lettre, le 3 septembre, le programme du séjour et le montant du solde qu’il réglera à son arrivée.</p>
-<h2>SMS — La veille de l’arrivée</h2>
-<div class="doc"><p>Le 7 septembre, vous envoyez un SMS à M. Arnout (06 45 18 72 30) pour lui rappeler l’arrivée du groupe le lendemain à 10 h et lui souhaiter la bienvenue au Golf Omaha Beach.</p>
+
+<h2>Situation 1 — Un stage pour Thibaut</h2>
+<div class="doc"><div class="mailh"><div><b>Le</b><span data-v="mail1">…</span></div><div><b>De</b>thierry.arnout@gmail.com</div><div><b>À</b>omahabeachgolfclub@sfr.fr</div><div><b>Objet</b>Demande de renseignements - stage</div></div><p>Bonjour,</p><p>Je vous remercie pour votre réponse à propos des cours. Je vous informerai rapidement de mon choix.</p><p>Les <span data-v="vac">…</span> approchent, et il me semble que vous proposez des stages découverte pour les enfants. Pouvez-vous me le confirmer et m’indiquer les tarifs et les horaires ? Mon fils Thibaut Arnout a 9 ans.</p><p>Je vous remercie.</p><p>Bonne journée,</p><p>Thierry Arnout<br>56 impasse Saint-Sauveur<br>14200 Hérouville-Saint-Clair</p></div>
+<div class="note"><b>N.B.</b> Le stage enfants de ces vacances est presque complet.</div>
+<p class="aide"><b>À faire :</b> répondez par courriel le <span data-v="mail1">…</span>. Donnez au client <b>les dates précises</b> du stage, les horaires, le tarif et les modalités d’inscription. Pour les dates, consultez le calendrier officiel des vacances scolaires sur le site de l’Éducation nationale (le golf se trouve dans l’académie de Normandie). Pour le stage, consultez le <a class="site" href="https://thle2.github.io/back_office_4_site_enseignant_golf/#stages" target="_blank" rel="noopener">site de l’enseignant du golf ↗</a> (il s’ouvre dans un nouvel onglet). Attention à ne pas confondre les cours et les stages.</p>
+
+<h2>Situation 2 — Un SMS à envoyer sans attendre</h2>
+<div class="doc"><p>Pendant que vous traitez le dossier de M. Arnout, l’accueil vous transmet une demande urgente, à traiter <b>en 5 minutes</b>.</p><p>M. Mehdi Van Inghelandt (06 72 41 58 03) s’est inscrit à la compétition de dimanche. Son dossier est incomplet : vous lui demandez de <b>déposer à l’accueil</b> du golf ou de <b>vous envoyer par e-mail</b> une copie de sa <b>licence</b> de l’année et de sa <b>carte verte</b>, afin de valider son inscription.</p>
 <p class="aide"><b>Rédigez ce SMS en 150 à 160 caractères, espaces compris.</b> Soyez convivial(e). Indiquez le nombre de caractères à la fin de votre réponse.</p></div>
-<h2>Le dossier Golf Omaha Beach</h2><details><summary>Annexe 1 — Tarifs hôtel-séminaire (Mercure Omaha Beach)</summary><div>
-<table><thead><tr><th>Prestation</th><th>Du 1er janvier au 31 mars et du 1er novembre au 31 décembre</th><th>Du 1er avril au 31 octobre</th></tr></thead><tbody>
-<tr><td><b>Le Résidentiel</b><br>La chambre, le petit déjeuner, 2 pauses gourmandes, le déjeuner et le dîner (boissons incluses)</td><td>145 € par personne en chambre single<br>130 € par personne en chambre twin</td><td>170 € par personne en chambre single<br>150 € par personne en chambre twin</td></tr>
-<tr><td><b>Le ½ Résidentiel</b><br>La chambre, le petit déjeuner, 2 pauses gourmandes, le déjeuner OU le dîner (boissons incluses)</td><td>130 € par personne en chambre single<br>115 € par personne en chambre twin</td><td>150 € par personne en chambre single<br>130 € par personne en chambre twin</td></tr>
-<tr><td><b>La journée d’étude</b><br>2 pauses gourmandes, le déjeuner</td><td>55 € par personne</td><td>60 € par personne</td></tr></tbody></table>
-<p>Nos tarifs comprennent la location de la salle de réunion (salle modulable équipée d’un écran géant tactile, d’un vidéoprojecteur et du Wi-Fi haut débit) et l’accès gratuit aux installations de bien-être : hammam, sauna, tennis, piscine extérieure chauffée (du 1er juin au 30 septembre), salle de remise en forme, spa.</p></div></details><details><summary>Tarifs golf retenus pour ce dossier</summary><div>
-<table><thead><tr><th>Prestation</th><th>Tarif</th></tr></thead><tbody>
-<tr><td>Green-fee 9 trous</td><td>60 € par joueur</td></tr><tr><td>Location d’un chariot manuel</td><td>7 € par chariot</td></tr></tbody></table>
-<p><small>Les tarifs du site du golf peuvent évoluer : pour ce dossier, retenez ceux-ci.</small></p></div></details><details><summary>Annexe 2 — Extrait des conditions générales de vente (hôtel-séminaire)</summary><div>
-<ul><li>La réservation est effective lorsque le client a versé un acompte. Le solde du séjour est versé le jour de l’arrivée.</li>
-<li>L’acompte est de 25 % du montant du séjour. Il n’est pas remboursé en cas d’annulation.</li>
-<li>En cas d’annulation moins de 15 jours avant la date d’arrivée, ou en cas de non-présentation, le montant total du séjour est dû.</li>
-<li>Le versement de l’acompte vaut acceptation des conditions générales.</li></ul></div></details><details><summary>Le complexe Golf Omaha Beach</summary><div>
+
+<h2>Situation 3 — Un client inquiet</h2>
+<div class="note"><b>N.B.</b> Vous avez bien reçu le chèque de M. Arnout. Cette situation réclame <b>deux productions</b> : un courriel et une lettre.</div>
+<div class="doc"><div class="mailh"><div><b>Le</b><span data-v="mail3">…</span></div><div><b>De</b>thierry.arnout@gmail.com</div><div><b>À</b>omahabeachgolfclub@sfr.fr</div><div><b>Objet</b>Chèque de réservation</div></div><p>Bonjour,</p><p>J’ai réservé le stage pour mon fils par courrier le <span data-v="courrier">…</span>. Ce courrier était accompagné du règlement par chèque.</p><p>À ce jour, je n’ai pas eu de retour et je suis inquiet. Avez-vous bien reçu mon paiement ?</p><p>Par ailleurs, merci de m’adresser une confirmation de ma réservation par lettre.</p><p>Cordialement,</p><p>Thierry Arnout<br>56 impasse Saint-Sauveur<br>14200 Hérouville-Saint-Clair</p></div>
+<p class="aide"><b>À faire, le <span data-v="mail3">…</span> :</b> répondez d’abord par <b>courriel</b> pour rassurer M. Arnout, puis rédigez la <b>lettre</b> qui confirme l’inscription de Thibaut au stage. Les deux écrits n’ont pas le même rôle : la lettre ne reprend pas le courriel.</p>
+
+<h2>Le dossier Golf Omaha Beach</h2>
+<details><summary>Le client — M. Thierry Arnout</summary><div><p>M. Arnout est directeur commercial de la société Technica Distribution, pour laquelle il a organisé un séminaire au Golf Omaha Beach. Il écrit désormais à titre personnel : répondez à son adresse personnelle.</p><p>Thierry Arnout<br>56 impasse Saint-Sauveur<br>14200 Hérouville-Saint-Clair<br>thierry.arnout@gmail.com</p></div></details>
+<details><summary>Annexe 3 — Les stages (les tarifs en vigueur figurent sur le site de l’enseignant)</summary><div><p><a class="site" href="https://thle2.github.io/back_office_4_site_enseignant_golf/#stages" target="_blank" rel="noopener">Voir les stages et leurs tarifs sur le site de l’enseignant ↗</a></p>
+<p><b>Le stage initiation</b> : 10 h sur une semaine, du lundi au vendredi de 17 h à 19 h, prêt de matériel.</p>
+<p><b>Les stages enfants</b> : 10 h, du lundi au vendredi, la première semaine des vacances scolaires (Toussaint, hiver, printemps, été), de 14 h à 16 h, prêt de matériel.</p></div></details>
+<details><summary>Le complexe Golf Omaha Beach</summary><div>
 <p>Vous êtes chargé(e) de clientèle à distance pour le complexe <b>Golf Omaha Beach</b>. Vous répondez à toutes les demandes de vos interlocuteurs, clients ou prospects. Assurez-vous d’avoir tous les éléments avant de rédiger vos réponses.</p>
 <p>Niché au cœur des plages du Débarquement en Normandie, le golf Omaha Beach propose deux parcours de 18 trous dans un environnement exceptionnel. La clientèle est composée de membres à l’année et de joueurs ponctuels, qui s’acquittent de « green-fees ». Le complexe est partenaire d’un hôtel-restaurant, le Mercure Omaha Beach, et accueille des séminaires la semaine et le week-end.</p>
-<p>Golf Omaha Beach<br>La Ferme Saint Sauveur<br>14520 Port-en-Bessin<br>www.golfomahabeach.fr · omahabeachgolfclub@sfr.fr<br>Tél. : 02 31 22 12 12</p></div></details><div class="box consigne"><b>Pour répondre</b> — Ce dossier reste affiché à côté des questions du LMS : vous pouvez le masquer et le réafficher à tout moment, le chronomètre continue de tourner. Rédigez votre réponse dans le LMS.</div></main><footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer></body></html>
+<p>Golf Omaha Beach<br>La Ferme Saint Sauveur<br>14520 Port-en-Bessin<br>www.golfomahabeach.fr · omahabeachgolfclub@sfr.fr<br>Tél. : 02 31 22 12 12</p></div></details>
+<div class="box consigne"><b>Pour répondre</b> — Ce dossier reste affiché à côté des questions du LMS : vous pouvez le masquer et le réafficher à tout moment, le chronomètre continue de tourner. Rédigez vos réponses dans le LMS.</div>
+<script>
+/* Scénario selon le mois de la séance : de janvier à septembre, vacances de la Toussaint de l'année en cours ;
+   d'octobre à décembre, vacances d'hiver suivantes (zone B, académie de Normandie).
+   Les dates du stage ne sont jamais affichées : le stagiaire les cherche. Table à compléter à la publication de chaque calendrier scolaire. */
+(function(){
+ var S={
+  "2026-toussaint":{vac:"vacances de la Toussaint",mail1:"14 septembre 2026",courrier:"1er octobre 2026",mail3:"9 octobre 2026"},
+  "2027-hiver":{vac:"vacances d’hiver",mail1:"18 janvier 2027",courrier:"1er février 2027",mail3:"10 février 2027"},
+  "2027-toussaint":{vac:"vacances de la Toussaint",mail1:"20 septembre 2027",courrier:"1er octobre 2027",mail3:"11 octobre 2027"},
+  "2028-hiver":{vac:"vacances d’hiver",mail1:"4 janvier 2028",courrier:"17 janvier 2028",mail3:"26 janvier 2028"}
+ };
+ var d=new Date(),m=d.getMonth()+1,y=d.getFullYear();
+ var k=(m>=10)?(y+1)+"-hiver":y+"-toussaint";
+ var v=S[k]||{vac:(m>=10?"vacances d’hiver":"vacances de la Toussaint"),mail1:"",courrier:"",mail3:""};
+ document.querySelectorAll("[data-v]").forEach(function(e){var x=v[e.getAttribute("data-v")];if(x)e.textContent=x;else if(e.getAttribute("data-v")!=="vac")e.textContent="(date du jour)";});
+})();
+</script>
+</main><footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer></body></html>
